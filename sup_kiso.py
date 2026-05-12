@@ -112,7 +112,7 @@ def SK_Isomap(dados, k, d, target):
             # Select the d eigenvectors associated to the d largest eigenvalues
             maiores_autovetores = w[:, ordem[::-1]]     
             # Projection matrix
-            Wpca = maiores_autovetores  # Autovetores nas colunas
+            Wpca = maiores_autovetores  # Eigenvectors in the columns
             matriz_pcs[i, :, :] = Wpca
     # Defines the patch-based matrix (graph)
     B = A.copy()
@@ -247,10 +247,10 @@ def PlotaDados(dados, labels, metodo):
 #%%%%%%%%%%%%%%%%%%%%  Data loading
 
 # OpenML datasets
-#X = skdata.load_digits()                                           
+X = skdata.load_digits()                                           
 #X = skdata.fetch_openml(name='optdigits', version=1)
 #X = skdata.fetch_openml(name='car-evaluation', version=1)         
-X = skdata.fetch_openml(name='wine-quality-white', version=1)     
+#X = skdata.fetch_openml(name='wine-quality-white', version=1)     
 #X = skdata.fetch_openml(name='wine-quality-red', version=1)       
 #X = skdata.fetch_openml(name='glass', version=1)                  
 #X = skdata.fetch_openml(name='ecoli', version=1)                  
@@ -336,35 +336,35 @@ print()
 # Data standardization (to deal with variables having different units/scales)
 dados = preprocessing.scale(dados)
 
-#%%%%%%%%%%%%% PLS
-model = PLSRegression(n_components=2)
-dados_pls = model.fit_transform(dados, y=target)
+# #%%%%%%%%%%%%% PLS
+# model = PLSRegression(n_components=2)
+# dados_pls = model.fit_transform(dados, y=target)
 
-#%%%%%%%%%%%% UMAP
-model = umap.UMAP(n_components=2, random_state=42)
-dados_umap = model.fit_transform(dados, y=target)
+# #%%%%%%%%%%%% UMAP
+# model = umap.UMAP(n_components=2, random_state=42)
+# dados_umap = model.fit_transform(dados, y=target)
 
-#%%%%%%%%%%%%% Supervised PCA
-dados_suppca = SupervisedPCA(dados, target, 2)
-dados_suppca = dados_suppca.T
+# #%%%%%%%%%%%%% Supervised PCA
+# dados_suppca = SupervisedPCA(dados, target, 2)
+# dados_suppca = dados_suppca.T
 
-#%%%%%%%%%%%% LDA
-if c > 2:
-    model = LinearDiscriminantAnalysis(n_components=2)
-else:
-    model = LinearDiscriminantAnalysis(n_components=1)
-dados_lda = model.fit_transform(dados, target)
+# #%%%%%%%%%%%% LDA
+# if c > 2:
+#     model = LinearDiscriminantAnalysis(n_components=2)
+# else:
+#     model = LinearDiscriminantAnalysis(n_components=1)
+# dados_lda = model.fit_transform(dados, target)
 
-#%%%%%%%%%%% Supervised classification
-L_umap = Classification(dados_pls[0], target, 'PLS')
-L_umap = Classification(dados_umap, target, 'S-UMAP')
-L_suppca = Classification(dados_suppca.real, target, 'SUP PCA')
-L_lda = Classification(dados_lda, target, 'LDA')
+# #%%%%%%%%%%% Supervised classification
+# L_umap = Classification(dados_pls[0], target, 'PLS')
+# L_umap = Classification(dados_umap, target, 'S-UMAP')
+# L_suppca = Classification(dados_suppca.real, target, 'SUP PCA')
+# L_lda = Classification(dados_lda, target, 'LDA')
 
-PlotaDados(dados_pls[0], target, 'PLS')
-PlotaDados(dados_umap, target, 'S-UMAP')
-PlotaDados(dados_suppca, target, 'SUP PCA')
-PlotaDados(dados_lda, target, 'LDA')
+# PlotaDados(dados_pls[0], target, 'PLS')
+# PlotaDados(dados_umap, target, 'S-UMAP')
+# PlotaDados(dados_suppca, target, 'SUP PCA')
+# PlotaDados(dados_lda, target, 'LDA')
 
 # SK-ISOMAP
 dados_skiso = SK_Isomap(dados, nn, 2, target)

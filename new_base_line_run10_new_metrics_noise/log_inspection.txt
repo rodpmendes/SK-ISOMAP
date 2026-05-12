@@ -1,0 +1,1008 @@
+Console from 
+E:\HD\UFSCar\2025\Artigo 2\git 7 - SK-ISOMAP - high curvature - swiss roll\new_high_curvature
+
+
+Maximum balanced accuracy for SUP K-ISO features: 0.746177
+Maximum macro F1-score for SUP K-ISO features: 0.747844
+
+cls_SUP K-ISO time: 3.056332588195801
+
+Maximum balanced accuracy for SUP K-ISO features: 0.828874
+Maximum macro F1-score for SUP K-ISO features: 0.830349
+
+cls_SUP K-ISO time: 5.6185197830200195
+
+Maximum balanced accuracy for SUP K-ISO features: 0.859436
+Maximum macro F1-score for SUP K-ISO features: 0.859510
+
+cls_SUP K-ISO time: 7.580441236495972
+
+Maximum balanced accuracy for SUP K-ISO features: 0.854486
+Maximum macro F1-score for SUP K-ISO features: 0.854656
+
+cls_SUP K-ISO time: 7.602852821350098
+
+Maximum balanced accuracy for SUP K-ISO features: 0.861044
+Maximum macro F1-score for SUP K-ISO features: 0.861413
+
+cls_SUP K-ISO time: 7.783462047576904
+
+Maximum balanced accuracy for SUP K-ISO features: 0.847681
+Maximum macro F1-score for SUP K-ISO features: 0.848860
+
+cls_SUP K-ISO time: 9.356552839279175
+
+Maximum balanced accuracy for SUP K-ISO features: 0.845248
+Maximum macro F1-score for SUP K-ISO features: 0.846680
+
+cls_SUP K-ISO time: 10.171173334121704
+
+Maximum balanced accuracy for SUP K-ISO features: 0.842938
+Maximum macro F1-score for SUP K-ISO features: 0.843900
+
+cls_SUP K-ISO time: 8.614897727966309
+
+K variation 5...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.0020949840545654297
+UMAP time: 6.003333806991577
+PCA time: 1.5289044380187988
+LDA time: 0.0020723342895507812
+NCA time: 15.591884136199951
+LMNN time: 14.779940843582153
+LFDA time: 0.07929539680480957
+SLPP time: 0.05098080635070801
+LDE time: 0.07934260368347168
+MFA time: 0.08460760116577148
+ISO time: 1.0074s
+knnGraph: 0.012846231460571289
+Cov matrices: 0.2740797996520996
+patch-based matrix: 1.1088368892669678
+G = nx.from_numpy_array(B): 0.06646394729614258
+D = nx.floyd_warshall_numpy(G): 33.037532329559326
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.029302358627319336
+B = -0.5*H.dot(D**2).dot(H): 0.1810624599456787
+D = nx.floyd_warshall_numpy(G)  : 0.020720958709716797
+Eigeendecomposition: 1.4397242069244385
+d variation: 0.002566099166870117
+SUP K-ISO time: 36.18148326873779
+
+Maximum balanced accuracy for PLS features: 0.657212
+Maximum macro F1-score for PLS features: 0.657911
+
+cls_PLS time: 1.6216044425964355
+
+Maximum balanced accuracy for S-UMAP features: 0.907198
+Maximum macro F1-score for S-UMAP features: 0.908685
+
+cls_S-UMAP time: 7.683939218521118
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.3783977031707764
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.5953783988952637
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.6777863502502441
+
+Maximum balanced accuracy for NCA features: 0.650199
+Maximum macro F1-score for NCA features: 0.650823
+
+cls_LMNN time: 1.897716760635376
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.7773780822753906
+
+Maximum balanced accuracy for SLPP features: 0.663604
+Maximum macro F1-score for SLPP features: 0.664450
+
+cls_SLPP time: 1.6095101833343506
+
+Maximum balanced accuracy for LDE features: 0.596253
+Maximum macro F1-score for LDE features: 0.592996
+
+cls_LDE time: 1.485034704208374
+
+Maximum balanced accuracy for MFA features: 0.640837
+Maximum macro F1-score for MFA features: 0.641233
+
+cls_MFA time: 1.6202213764190674
+
+Maximum balanced accuracy for ISO features: 0.671359
+Maximum macro F1-score for ISO features: 0.672293
+
+cls_ISO time: 1.2596125602722168
+
+Maximum balanced accuracy for SUP K-ISO features: 0.757562
+Maximum macro F1-score for SUP K-ISO features: 0.759852
+
+cls_SUP K-ISO time: 3.7393972873687744
+
+Maximum balanced accuracy for SUP K-ISO features: 0.852218
+Maximum macro F1-score for SUP K-ISO features: 0.853751
+
+cls_SUP K-ISO time: 7.63417387008667
+
+Maximum balanced accuracy for SUP K-ISO features: 0.885297
+Maximum macro F1-score for SUP K-ISO features: 0.885691
+
+cls_SUP K-ISO time: 7.728430986404419
+
+Maximum balanced accuracy for SUP K-ISO features: 0.887813
+Maximum macro F1-score for SUP K-ISO features: 0.888603
+
+cls_SUP K-ISO time: 7.646662712097168
+
+Maximum balanced accuracy for SUP K-ISO features: 0.883977
+Maximum macro F1-score for SUP K-ISO features: 0.884604
+
+cls_SUP K-ISO time: 7.701372385025024
+
+Maximum balanced accuracy for SUP K-ISO features: 0.877295
+Maximum macro F1-score for SUP K-ISO features: 0.878363
+
+cls_SUP K-ISO time: 9.543720722198486
+
+Maximum balanced accuracy for SUP K-ISO features: 0.882039
+Maximum macro F1-score for SUP K-ISO features: 0.883348
+
+cls_SUP K-ISO time: 9.66373085975647
+
+Maximum balanced accuracy for SUP K-ISO features: 0.880925
+Maximum macro F1-score for SUP K-ISO features: 0.882305
+
+cls_SUP K-ISO time: 9.084110975265503
+
+K variation 10...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.002275705337524414
+UMAP time: 6.4092583656311035
+PCA time: 1.5387611389160156
+LDA time: 0.001995086669921875
+NCA time: 15.609100580215454
+LMNN time: 18.91414451599121
+LFDA time: 0.06143355369567871
+SLPP time: 0.05438065528869629
+LDE time: 0.08682847023010254
+MFA time: 0.09955024719238281
+ISO time: 1.2969s
+knnGraph: 0.013960838317871094
+Cov matrices: 0.2656686305999756
+patch-based matrix: 1.2118022441864014
+G = nx.from_numpy_array(B): 0.10120439529418945
+D = nx.floyd_warshall_numpy(G): 33.51285243034363
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.031219005584716797
+B = -0.5*H.dot(D**2).dot(H): 0.1806316375732422
+D = nx.floyd_warshall_numpy(G)  : 0.018772125244140625
+Eigeendecomposition: 1.4315681457519531
+d variation: 0.00209808349609375
+SUP K-ISO time: 36.77906560897827
+
+Maximum balanced accuracy for PLS features: 0.657212
+Maximum macro F1-score for PLS features: 0.657911
+
+cls_PLS time: 1.5901427268981934
+
+Maximum balanced accuracy for S-UMAP features: 0.988987
+Maximum macro F1-score for S-UMAP features: 0.988887
+
+cls_S-UMAP time: 2.1720480918884277
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.4011344909667969
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.5748205184936523
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.7201836109161377
+
+Maximum balanced accuracy for NCA features: 0.572745
+Maximum macro F1-score for NCA features: 0.565408
+
+cls_LMNN time: 1.4941842555999756
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.7312438488006592
+
+Maximum balanced accuracy for SLPP features: 0.661048
+Maximum macro F1-score for SLPP features: 0.661792
+
+cls_SLPP time: 1.8865091800689697
+
+Maximum balanced accuracy for LDE features: 0.604873
+Maximum macro F1-score for LDE features: 0.602469
+
+cls_LDE time: 1.820462703704834
+
+Maximum balanced accuracy for MFA features: 0.604748
+Maximum macro F1-score for MFA features: 0.604293
+
+cls_MFA time: 1.4357104301452637
+
+Maximum balanced accuracy for ISO features: 0.666698
+Maximum macro F1-score for ISO features: 0.667504
+
+cls_ISO time: 1.2764644622802734
+
+Maximum balanced accuracy for SUP K-ISO features: 0.841865
+Maximum macro F1-score for SUP K-ISO features: 0.841509
+
+cls_SUP K-ISO time: 1.5458848476409912
+
+Maximum balanced accuracy for SUP K-ISO features: 0.864425
+Maximum macro F1-score for SUP K-ISO features: 0.863034
+
+cls_SUP K-ISO time: 8.0194251537323
+
+Maximum balanced accuracy for SUP K-ISO features: 0.905960
+Maximum macro F1-score for SUP K-ISO features: 0.904341
+
+cls_SUP K-ISO time: 8.109980583190918
+
+Maximum balanced accuracy for SUP K-ISO features: 0.919695
+Maximum macro F1-score for SUP K-ISO features: 0.918382
+
+cls_SUP K-ISO time: 8.02306318283081
+
+Maximum balanced accuracy for SUP K-ISO features: 0.933636
+Maximum macro F1-score for SUP K-ISO features: 0.932465
+
+cls_SUP K-ISO time: 8.217047929763794
+
+Maximum balanced accuracy for SUP K-ISO features: 0.948155
+Maximum macro F1-score for SUP K-ISO features: 0.948431
+
+cls_SUP K-ISO time: 9.65970516204834
+
+Maximum balanced accuracy for SUP K-ISO features: 0.945638
+Maximum macro F1-score for SUP K-ISO features: 0.945455
+
+cls_SUP K-ISO time: 8.778595685958862
+
+Maximum balanced accuracy for SUP K-ISO features: 0.950794
+Maximum macro F1-score for SUP K-ISO features: 0.950515
+
+cls_SUP K-ISO time: 8.061850547790527
+
+K variation 20...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.0020046234130859375
+UMAP time: 7.038878440856934
+PCA time: 1.46073317527771
+LDA time: 0.0022203922271728516
+NCA time: 15.696671724319458
+LMNN time: 26.53583335876465
+LFDA time: 0.06103920936584473
+SLPP time: 0.07069230079650879
+LDE time: 0.10734820365905762
+MFA time: 0.12667202949523926
+ISO time: 1.7413s
+knnGraph: 0.017709970474243164
+Cov matrices: 0.27299022674560547
+patch-based matrix: 1.5122146606445312
+G = nx.from_numpy_array(B): 0.17966675758361816
+D = nx.floyd_warshall_numpy(G): 33.60744285583496
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.0355229377746582
+B = -0.5*H.dot(D**2).dot(H): 0.17896771430969238
+D = nx.floyd_warshall_numpy(G)  : 0.020342111587524414
+Eigeendecomposition: 1.4252674579620361
+d variation: 0.002004384994506836
+SUP K-ISO time: 37.260162115097046
+
+Maximum balanced accuracy for PLS features: 0.658738
+Maximum macro F1-score for PLS features: 0.659500
+
+cls_PLS time: 1.697859764099121
+
+Maximum balanced accuracy for S-UMAP features: 0.998886
+Maximum macro F1-score for S-UMAP features: 0.998989
+
+cls_S-UMAP time: 1.4650747776031494
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.2842037677764893
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.7013015747070312
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.6046648025512695
+
+Maximum balanced accuracy for NCA features: 0.560991
+Maximum macro F1-score for NCA features: 0.549419
+
+cls_LMNN time: 1.3596515655517578
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.6398398876190186
+
+Maximum balanced accuracy for SLPP features: 0.660429
+Maximum macro F1-score for SLPP features: 0.661090
+
+cls_SLPP time: 1.6571850776672363
+
+Maximum balanced accuracy for LDE features: 0.672183
+Maximum macro F1-score for LDE features: 0.673147
+
+cls_LDE time: 1.531104326248169
+
+Maximum balanced accuracy for MFA features: 0.670864
+Maximum macro F1-score for MFA features: 0.671807
+
+cls_MFA time: 1.645937442779541
+
+Maximum balanced accuracy for ISO features: 0.656058
+Maximum macro F1-score for ISO features: 0.656366
+
+cls_ISO time: 1.2981643676757812
+
+Maximum balanced accuracy for SUP K-ISO features: 0.822811
+Maximum macro F1-score for SUP K-ISO features: 0.824254
+
+cls_SUP K-ISO time: 1.659938097000122
+
+Maximum balanced accuracy for SUP K-ISO features: 0.860632
+Maximum macro F1-score for SUP K-ISO features: 0.861291
+
+cls_SUP K-ISO time: 1.6355721950531006
+
+Maximum balanced accuracy for SUP K-ISO features: 0.874696
+Maximum macro F1-score for SUP K-ISO features: 0.874696
+
+cls_SUP K-ISO time: 1.7395813465118408
+
+Maximum balanced accuracy for SUP K-ISO features: 0.980162
+Maximum macro F1-score for SUP K-ISO features: 0.981746
+
+cls_SUP K-ISO time: 2.996584177017212
+
+Maximum balanced accuracy for SUP K-ISO features: 0.985523
+Maximum macro F1-score for SUP K-ISO features: 0.986826
+
+cls_SUP K-ISO time: 3.3254125118255615
+
+Maximum balanced accuracy for SUP K-ISO features: 0.987049
+Maximum macro F1-score for SUP K-ISO features: 0.987853
+
+cls_SUP K-ISO time: 4.588775157928467
+
+Maximum balanced accuracy for SUP K-ISO features: 0.987874
+Maximum macro F1-score for SUP K-ISO features: 0.987874
+
+cls_SUP K-ISO time: 5.346395492553711
+
+Maximum balanced accuracy for SUP K-ISO features: 0.986966
+Maximum macro F1-score for SUP K-ISO features: 0.986866
+
+cls_SUP K-ISO time: 5.2314229011535645
+
+K variation 30...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.002146005630493164
+UMAP time: 7.504584312438965
+PCA time: 1.4624922275543213
+LDA time: 0.002252340316772461
+NCA time: 15.672678709030151
+LMNN time: 37.61228370666504
+LFDA time: 0.06171274185180664
+SLPP time: 0.08523821830749512
+LDE time: 0.12563061714172363
+MFA time: 0.15431976318359375
+ISO time: 2.1029s
+knnGraph: 0.021794557571411133
+Cov matrices: 0.2738041877746582
+patch-based matrix: 1.6979987621307373
+G = nx.from_numpy_array(B): 0.25658297538757324
+D = nx.floyd_warshall_numpy(G): 33.269450426101685
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.03410696983337402
+B = -0.5*H.dot(D**2).dot(H): 0.21445536613464355
+D = nx.floyd_warshall_numpy(G)  : 0.020860671997070312
+Eigeendecomposition: 1.4522795677185059
+d variation: 0.002008199691772461
+SUP K-ISO time: 37.25183153152466
+
+Maximum balanced accuracy for PLS features: 0.657212
+Maximum macro F1-score for PLS features: 0.657911
+
+cls_PLS time: 1.7799663543701172
+
+Maximum balanced accuracy for S-UMAP features: 1.000000
+Maximum macro F1-score for S-UMAP features: 1.000000
+
+cls_S-UMAP time: 1.4063465595245361
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.3843297958374023
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.5993905067443848
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.7115769386291504
+
+Maximum balanced accuracy for NCA features: 0.565526
+Maximum macro F1-score for NCA features: 0.559922
+
+cls_LMNN time: 1.3636794090270996
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.6617982387542725
+
+Maximum balanced accuracy for SLPP features: 0.659768
+Maximum macro F1-score for SLPP features: 0.660565
+
+cls_SLPP time: 1.6964452266693115
+
+Maximum balanced accuracy for LDE features: 0.606148
+Maximum macro F1-score for LDE features: 0.606451
+
+cls_LDE time: 1.5779178142547607
+
+Maximum balanced accuracy for MFA features: 0.606148
+Maximum macro F1-score for MFA features: 0.606451
+
+cls_MFA time: 1.6456334590911865
+
+Maximum balanced accuracy for ISO features: 0.649376
+Maximum macro F1-score for ISO features: 0.649341
+
+cls_ISO time: 1.285038709640503
+
+Maximum balanced accuracy for SUP K-ISO features: 0.828750
+Maximum macro F1-score for SUP K-ISO features: 0.830872
+
+cls_SUP K-ISO time: 1.853684425354004
+
+Maximum balanced accuracy for SUP K-ISO features: 0.858405
+Maximum macro F1-score for SUP K-ISO features: 0.859202
+
+cls_SUP K-ISO time: 1.8560335636138916
+
+Maximum balanced accuracy for SUP K-ISO features: 0.873542
+Maximum macro F1-score for SUP K-ISO features: 0.875111
+
+cls_SUP K-ISO time: 1.947389841079712
+
+Maximum balanced accuracy for SUP K-ISO features: 0.995958
+Maximum macro F1-score for SUP K-ISO features: 0.995958
+
+cls_SUP K-ISO time: 3.2558395862579346
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997072
+Maximum macro F1-score for SUP K-ISO features: 0.996969
+
+cls_SUP K-ISO time: 3.495865821838379
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997072
+Maximum macro F1-score for SUP K-ISO features: 0.996969
+
+cls_SUP K-ISO time: 3.9043188095092773
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997278
+Maximum macro F1-score for SUP K-ISO features: 0.996970
+
+cls_SUP K-ISO time: 3.947916030883789
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997072
+Maximum macro F1-score for SUP K-ISO features: 0.996969
+
+cls_SUP K-ISO time: 3.898656129837036
+
+K variation 40...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.002630949020385742
+UMAP time: 7.762488126754761
+PCA time: 1.5181999206542969
+LDA time: 0.0034563541412353516
+NCA time: 15.787059783935547
+LMNN time: 86.1267032623291
+LFDA time: 0.061387062072753906
+SLPP time: 0.09900927543640137
+LDE time: 0.14357757568359375
+MFA time: 0.17850232124328613
+ISO time: 2.4688s
+knnGraph: 0.030690670013427734
+Cov matrices: 0.31320977210998535
+patch-based matrix: 1.9410028457641602
+G = nx.from_numpy_array(B): 0.33373379707336426
+D = nx.floyd_warshall_numpy(G): 33.92250871658325
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.031143903732299805
+B = -0.5*H.dot(D**2).dot(H): 0.1755661964416504
+D = nx.floyd_warshall_numpy(G)  : 0.019214868545532227
+Eigeendecomposition: 1.4900033473968506
+d variation: 0.0013802051544189453
+SUP K-ISO time: 38.271130323410034
+
+Maximum balanced accuracy for PLS features: 0.657830
+Maximum macro F1-score for PLS features: 0.658584
+
+cls_PLS time: 1.6648378372192383
+
+Maximum balanced accuracy for S-UMAP features: 1.000000
+Maximum macro F1-score for S-UMAP features: 1.000000
+
+cls_S-UMAP time: 1.441824197769165
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.3210976123809814
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.7044832706451416
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.6479737758636475
+
+Maximum balanced accuracy for NCA features: 0.578064
+Maximum macro F1-score for NCA features: 0.573404
+
+cls_LMNN time: 1.3568787574768066
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.7747511863708496
+
+Maximum balanced accuracy for SLPP features: 0.654530
+Maximum macro F1-score for SLPP features: 0.655243
+
+cls_SLPP time: 1.6101276874542236
+
+Maximum balanced accuracy for LDE features: 0.607965
+Maximum macro F1-score for LDE features: 0.607276
+
+cls_LDE time: 1.6149332523345947
+
+Maximum balanced accuracy for MFA features: 0.610192
+Maximum macro F1-score for MFA features: 0.609632
+
+cls_MFA time: 1.5340750217437744
+
+Maximum balanced accuracy for ISO features: 0.647974
+Maximum macro F1-score for ISO features: 0.648086
+
+cls_ISO time: 1.379668951034546
+
+Maximum balanced accuracy for SUP K-ISO features: 0.845620
+Maximum macro F1-score for SUP K-ISO features: 0.848064
+
+cls_SUP K-ISO time: 1.977632761001587
+
+Maximum balanced accuracy for SUP K-ISO features: 0.868552
+Maximum macro F1-score for SUP K-ISO features: 0.871407
+
+cls_SUP K-ISO time: 1.9524881839752197
+
+Maximum balanced accuracy for SUP K-ISO features: 0.961105
+Maximum macro F1-score for SUP K-ISO features: 0.960630
+
+cls_SUP K-ISO time: 3.1650948524475098
+
+Maximum balanced accuracy for SUP K-ISO features: 0.993442
+Maximum macro F1-score for SUP K-ISO features: 0.992934
+
+cls_SUP K-ISO time: 3.0876858234405518
+
+Maximum balanced accuracy for SUP K-ISO features: 0.992328
+Maximum macro F1-score for SUP K-ISO features: 0.991922
+
+cls_SUP K-ISO time: 3.168026924133301
+
+Maximum balanced accuracy for SUP K-ISO features: 0.992328
+Maximum macro F1-score for SUP K-ISO features: 0.991922
+
+cls_SUP K-ISO time: 3.527332067489624
+
+Maximum balanced accuracy for SUP K-ISO features: 0.995051
+Maximum macro F1-score for SUP K-ISO features: 0.994948
+
+cls_SUP K-ISO time: 3.5655643939971924
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997072
+Maximum macro F1-score for SUP K-ISO features: 0.996969
+
+cls_SUP K-ISO time: 3.647439479827881
+
+K variation 45...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.0021953582763671875
+UMAP time: 8.074892282485962
+PCA time: 1.4699842929840088
+LDA time: 0.003843545913696289
+NCA time: 15.618860483169556
+LMNN time: 97.60668754577637
+LFDA time: 0.061225175857543945
+SLPP time: 0.10450887680053711
+LDE time: 0.14992332458496094
+MFA time: 0.19617271423339844
+ISO time: 2.7038s
+knnGraph: 0.025733470916748047
+Cov matrices: 0.272996187210083
+patch-based matrix: 2.103696584701538
+G = nx.from_numpy_array(B): 0.36173558235168457
+D = nx.floyd_warshall_numpy(G): 33.152788400650024
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.03287458419799805
+B = -0.5*H.dot(D**2).dot(H): 0.17593860626220703
+D = nx.floyd_warshall_numpy(G)  : 0.01847100257873535
+Eigeendecomposition: 1.4282851219177246
+d variation: 0.0010480880737304688
+SUP K-ISO time: 37.584413290023804
+
+Maximum balanced accuracy for PLS features: 0.657212
+Maximum macro F1-score for PLS features: 0.657911
+
+cls_PLS time: 1.7017278671264648
+
+Maximum balanced accuracy for S-UMAP features: 1.000000
+Maximum macro F1-score for S-UMAP features: 1.000000
+
+cls_S-UMAP time: 1.4415464401245117
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.3574275970458984
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.6025359630584717
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.6593067646026611
+
+Maximum balanced accuracy for NCA features: 0.581405
+Maximum macro F1-score for NCA features: 0.577161
+
+cls_LMNN time: 1.4817829132080078
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.7014257907867432
+
+Maximum balanced accuracy for SLPP features: 0.659603
+Maximum macro F1-score for SLPP features: 0.660258
+
+cls_SLPP time: 1.6139254570007324
+
+Maximum balanced accuracy for LDE features: 0.593119
+Maximum macro F1-score for LDE features: 0.589008
+
+cls_LDE time: 1.4372847080230713
+
+Maximum balanced accuracy for MFA features: 0.592375
+Maximum macro F1-score for MFA features: 0.590592
+
+cls_MFA time: 1.4702296257019043
+
+Maximum balanced accuracy for ISO features: 0.648590
+Maximum macro F1-score for ISO features: 0.649162
+
+cls_ISO time: 1.2577707767486572
+
+Maximum balanced accuracy for SUP K-ISO features: 0.834195
+Maximum macro F1-score for SUP K-ISO features: 0.836707
+
+cls_SUP K-ISO time: 2.0177626609802246
+
+Maximum balanced accuracy for SUP K-ISO features: 0.869088
+Maximum macro F1-score for SUP K-ISO features: 0.870918
+
+cls_SUP K-ISO time: 2.082709789276123
+
+Maximum balanced accuracy for SUP K-ISO features: 0.984327
+Maximum macro F1-score for SUP K-ISO features: 0.984826
+
+cls_SUP K-ISO time: 3.278717041015625
+
+Maximum balanced accuracy for SUP K-ISO features: 0.987255
+Maximum macro F1-score for SUP K-ISO features: 0.987858
+
+cls_SUP K-ISO time: 3.420444965362549
+
+Maximum balanced accuracy for SUP K-ISO features: 0.989276
+Maximum macro F1-score for SUP K-ISO features: 0.989882
+
+cls_SUP K-ISO time: 3.4119207859039307
+
+Maximum balanced accuracy for SUP K-ISO features: 0.989689
+Maximum macro F1-score for SUP K-ISO features: 0.989891
+
+cls_SUP K-ISO time: 4.1915483474731445
+
+Maximum balanced accuracy for SUP K-ISO features: 0.991916
+Maximum macro F1-score for SUP K-ISO features: 0.991916
+
+cls_SUP K-ISO time: 3.9478182792663574
+
+Maximum balanced accuracy for SUP K-ISO features: 0.992823
+Maximum macro F1-score for SUP K-ISO features: 0.992925
+
+cls_SUP K-ISO time: 4.051519393920898
+
+K variation 50...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.002407073974609375
+UMAP time: 8.075879335403442
+PCA time: 1.4941179752349854
+LDA time: 0.0047910213470458984
+NCA time: 16.652315139770508
+LMNN time: 127.21596574783325
+LFDA time: 0.060976505279541016
+SLPP time: 0.11530518531799316
+LDE time: 0.167647123336792
+MFA time: 0.20425105094909668
+ISO time: 2.8516s
+knnGraph: 0.0268094539642334
+Cov matrices: 0.27007627487182617
+patch-based matrix: 2.1322031021118164
+G = nx.from_numpy_array(B): 0.40209341049194336
+D = nx.floyd_warshall_numpy(G): 34.083585262298584
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.032053232192993164
+B = -0.5*H.dot(D**2).dot(H): 0.1807878017425537
+D = nx.floyd_warshall_numpy(G)  : 0.02019357681274414
+Eigeendecomposition: 1.411111831665039
+d variation: 0.00231170654296875
+SUP K-ISO time: 38.56944441795349
+
+Maximum balanced accuracy for PLS features: 0.657212
+Maximum macro F1-score for PLS features: 0.657911
+
+cls_PLS time: 1.6579034328460693
+
+Maximum balanced accuracy for S-UMAP features: 1.000000
+Maximum macro F1-score for S-UMAP features: 1.000000
+
+cls_S-UMAP time: 1.4656729698181152
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.3029518127441406
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.5904841423034668
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.604992389678955
+
+Maximum balanced accuracy for NCA features: 0.584994
+Maximum macro F1-score for NCA features: 0.580512
+
+cls_LMNN time: 1.392303466796875
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.6388540267944336
+
+Maximum balanced accuracy for SLPP features: 0.658695
+Maximum macro F1-score for SLPP features: 0.659331
+
+cls_SLPP time: 1.5944757461547852
+
+Maximum balanced accuracy for LDE features: 0.608584
+Maximum macro F1-score for LDE features: 0.608136
+
+cls_LDE time: 1.6028730869293213
+
+Maximum balanced accuracy for MFA features: 0.608584
+Maximum macro F1-score for MFA features: 0.608136
+
+cls_MFA time: 1.565742015838623
+
+Maximum balanced accuracy for ISO features: 0.647355
+Maximum macro F1-score for ISO features: 0.647266
+
+cls_ISO time: 1.3307545185089111
+
+Maximum balanced accuracy for SUP K-ISO features: 0.885834
+Maximum macro F1-score for SUP K-ISO features: 0.888789
+
+cls_SUP K-ISO time: 2.1950843334198
+
+Maximum balanced accuracy for SUP K-ISO features: 0.901507
+Maximum macro F1-score for SUP K-ISO features: 0.904229
+
+cls_SUP K-ISO time: 2.258103132247925
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997773
+Maximum macro F1-score for SUP K-ISO features: 0.997978
+
+cls_SUP K-ISO time: 2.8201520442962646
+
+Maximum balanced accuracy for SUP K-ISO features: 0.995546
+Maximum macro F1-score for SUP K-ISO features: 0.995955
+
+cls_SUP K-ISO time: 2.728590965270996
+
+Maximum balanced accuracy for SUP K-ISO features: 0.996659
+Maximum macro F1-score for SUP K-ISO features: 0.996967
+
+cls_SUP K-ISO time: 3.050340414047241
+
+Maximum balanced accuracy for SUP K-ISO features: 0.998886
+Maximum macro F1-score for SUP K-ISO features: 0.998989
+
+cls_SUP K-ISO time: 3.660243272781372
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997773
+Maximum macro F1-score for SUP K-ISO features: 0.997978
+
+cls_SUP K-ISO time: 3.7968242168426514
+
+Maximum balanced accuracy for SUP K-ISO features: 0.998185
+Maximum macro F1-score for SUP K-ISO features: 0.997980
+
+cls_SUP K-ISO time: 4.262959241867065
+
+K variation 100...
+Run 1: Processando swiss_roll_non_geodesic_extreme com 200% de ruído gaussiano...
+PLS time: 0.002496480941772461
+UMAP time: 9.122476577758789
+PCA time: 1.4988963603973389
+LDA time: 0.0014891624450683594
+NCA time: 15.702065229415894
+LMNN time: 456.4347565174103
+LFDA time: 0.06538963317871094
+SLPP time: 0.18799281120300293
+LDE time: 0.256807804107666
+MFA time: 0.3468620777130127
+ISO time: 4.6750s
+knnGraph: 0.04271435737609863
+Cov matrices: 0.2810194492340088
+patch-based matrix: 3.3675637245178223
+G = nx.from_numpy_array(B): 0.9306306838989258
+D = nx.floyd_warshall_numpy(G): 33.39912557601929
+H = np.eye(n, n) - (1/n)*np.ones((n, n)): 0.03166675567626953
+B = -0.5*H.dot(D**2).dot(H): 0.17683959007263184
+D = nx.floyd_warshall_numpy(G)  : 0.01781296730041504
+Eigeendecomposition: 1.4449620246887207
+d variation: 0.002048015594482422
+SUP K-ISO time: 39.70491600036621
+
+Maximum balanced accuracy for PLS features: 0.658531
+Maximum macro F1-score for PLS features: 0.659278
+
+cls_PLS time: 1.6368753910064697
+
+Maximum balanced accuracy for S-UMAP features: 1.000000
+Maximum macro F1-score for S-UMAP features: 1.000000
+
+cls_S-UMAP time: 1.3727352619171143
+
+Maximum balanced accuracy for SUP PCA features: 0.661543
+Maximum macro F1-score for SUP PCA features: 0.662239
+
+cls_SUP PCA time: 1.2706358432769775
+
+Maximum balanced accuracy for LDA features: 0.658325
+Maximum macro F1-score for LDA features: 0.659052
+
+cls_LDA time: 1.608851671218872
+
+Maximum balanced accuracy for NCA features: 0.661995
+Maximum macro F1-score for NCA features: 0.662813
+
+cls_NCA time: 1.5925652980804443
+
+Maximum balanced accuracy for NCA features: 0.579673
+Maximum macro F1-score for NCA features: 0.574697
+
+cls_LMNN time: 1.2400872707366943
+
+Maximum balanced accuracy for LFDA features: 0.653788
+Maximum macro F1-score for LFDA features: 0.654483
+
+cls_LFDA time: 1.6203129291534424
+
+Maximum balanced accuracy for SLPP features: 0.657788
+Maximum macro F1-score for SLPP features: 0.658403
+
+cls_SLPP time: 1.6494853496551514
+
+Maximum balanced accuracy for LDE features: 0.621864
+Maximum macro F1-score for LDE features: 0.622155
+
+cls_LDE time: 1.5685293674468994
+
+Maximum balanced accuracy for MFA features: 0.621864
+Maximum macro F1-score for MFA features: 0.622155
+
+cls_MFA time: 1.5659010410308838
+
+Maximum balanced accuracy for ISO features: 0.649417
+Maximum macro F1-score for ISO features: 0.649882
+
+cls_ISO time: 1.2989873886108398
+
+Maximum balanced accuracy for SUP K-ISO features: 0.943577
+Maximum macro F1-score for SUP K-ISO features: 0.945211
+
+cls_SUP K-ISO time: 3.0664093494415283
+
+Maximum balanced accuracy for SUP K-ISO features: 0.943577
+Maximum macro F1-score for SUP K-ISO features: 0.945211
+
+cls_SUP K-ISO time: 3.321709394454956
+
+Maximum balanced accuracy for SUP K-ISO features: 0.996659
+Maximum macro F1-score for SUP K-ISO features: 0.996967
+
+cls_SUP K-ISO time: 3.245560646057129
+
+Maximum balanced accuracy for SUP K-ISO features: 0.996659
+Maximum macro F1-score for SUP K-ISO features: 0.996967
+
+cls_SUP K-ISO time: 3.2057130336761475
+
+Maximum balanced accuracy for SUP K-ISO features: 0.996659
+Maximum macro F1-score for SUP K-ISO features: 0.996967
+
+cls_SUP K-ISO time: 3.7760443687438965
+
+Maximum balanced accuracy for SUP K-ISO features: 0.996865
+Maximum macro F1-score for SUP K-ISO features: 0.996968
+Maximum balanced accuracy for SUP K-ISO features: 0.996865
+Maximum macro F1-score for SUP K-ISO features: 0.996968
+Maximum macro F1-score for SUP K-ISO features: 0.996968
+
+
+cls_SUP K-ISO time: 3.9416160583496094
+cls_SUP K-ISO time: 3.9416160583496094
+
+Maximum balanced accuracy for SUP K-ISO features: 0.996865
+Maximum macro F1-score for SUP K-ISO features: 0.996968
+
+cls_SUP K-ISO time: 3.9315521717071533
+
+Maximum balanced accuracy for SUP K-ISO features: 0.997072
+Maximum macro F1-score for SUP K-ISO features: 0.996969
+
+cls_SUP K-ISO time: 4.070857048034668
